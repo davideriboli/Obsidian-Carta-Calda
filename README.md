@@ -1,0 +1,88 @@
+# Carta Calda
+
+A low-eye-strain **light** theme for [Obsidian](https://obsidian.md), pairing warm paper reading surfaces with a high-contrast charcoal top bar and ribbon and calm slate-blue accents.
+
+Created by **[Davide Riboli](https://davideriboli.net)** (personal website and newsletter on Substack).
+
+![Carta Calda overview in Obsidian](screenshots/overview.png)
+
+## Design & Palette
+
+**Carta Calda** is designed for long reading and writing sessions without harsh pure-white glare:
+
+- **Warm paper surfaces**: primary editor canvas in `#f8f5ef` (`--background-primary`) and alternating/callout surfaces in `#f4f1ea` (`--background-primary-alt`), complemented by soft parchment sidebars and status bar (`#ece8de` / `#e5e0d5`).
+- **Warm charcoal chrome**: left ribbon and focused top tab bar in `#2b2a27` (`#3d3b37` when unfocused) with high-contrast light icons (`#ebe6dc` / `#ffffff`), framing the workspace cleanly while keeping the page bright.
+- **Slate blue accent**: `#3d5a6c` for interactive accents, active sidebar items, focused borders, checkboxes, and graph nodes, paired with muted `#2c4e63` links and subdued semantic colors across callouts, tags, and code syntax.
+- **Readable typography**: uses `Atkinson Hyperlegible` for both UI and body text (`1.6` line height) and `IBM Plex Mono` for inline code and code blocks.
+
+| Role | Color |
+| --- | --- |
+| Primary background | `#f8f5ef` |
+| Alternate background | `#f4f1ea` |
+| Secondary background / sidebar | `#ece8de` |
+| Ribbon & focused title bar | `#2b2a27` |
+| Unfocused title bar | `#3d3b37` |
+| Accent (slate blue) | `#3d5a6c` |
+| Body text | `#232323` |
+| Muted text | `#636059` |
+| Borders | `#cfc9bc` |
+
+### Recommended Fonts
+
+The stylesheet references locally installed fonts and falls back gracefully to system `sans-serif` and `monospace` if they are absent. For the intended typography, install:
+
+- **Atkinson Hyperlegible** (interface and reading/editing text)
+- **IBM Plex Mono** (code blocks and monospace elements)
+
+## Installation
+
+> **Note:** Carta Calda is a **Light** theme. Make sure **Settings → Appearance → Base color scheme** is set to **Light**.
+
+### Via BRAT (Recommended for Testing & Auto-Updates)
+
+1. Install and enable the **BRAT** (Beta Reviewers Auto-update Tester) community plugin in Obsidian.
+2. Open **Settings → BRAT → Add Beta Theme**.
+3. Enter the repository URL:
+   ```text
+   https://github.com/davideriboli/Obsidian-Carta-Calda
+   ```
+4. Click **Add Theme**.
+5. Open **Settings → Appearance**, set **Base color scheme** to **Light**, and select **Carta Calda** under **Themes**.
+
+### Manual Installation
+
+1. Download `manifest.json` and `theme.css` from this repository (or from the latest GitHub Release).
+2. Inside your Obsidian vault, create the folder:
+   ```text
+   <your-vault>/.obsidian/themes/Carta Calda/
+   ```
+3. Copy `manifest.json` and `theme.css` into that folder.
+4. In Obsidian, go to **Settings → Appearance**, click the reload icon next to **Themes**, set **Base color scheme** to **Light**, and select **Carta Calda**.
+
+## Screenshots
+
+All screenshots below were captured directly from Obsidian in **Light** mode at **16:9** aspect ratio using a sample Linux reference vault (`screenshot.png` in the repository root provides the `512×288` 16:9 thumbnail for the Obsidian Community Themes directory).
+
+### Long-Form Reading & Outline
+
+![Long-form reading with callouts, highlights, and right outline pane](screenshots/reading-prose.png)
+
+### Text, Diagrams & Images
+
+![Notes combining technical diagrams, photographs, and prose](screenshots/text-and-images.png)
+
+### Tables & Syntax-Highlighted Code
+
+![Striped Markdown tables and Bash code blocks in IBM Plex Mono](screenshots/code-and-tables.png)
+
+### Split View & Graph View
+
+![Split workspace pairing systemd notes and callouts with Graph View](screenshots/split-and-graph.png)
+
+## Author
+
+**Davide Riboli** — [https://davideriboli.net](https://davideriboli.net) (Substack)
+
+## License
+
+This theme is released under the [MIT License](LICENSE).
