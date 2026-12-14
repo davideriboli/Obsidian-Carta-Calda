@@ -31,14 +31,22 @@ Created by **[Davide Riboli](https://davideriboli.net)** (personal website and n
 
 The stylesheet references locally installed fonts and falls back gracefully to system `sans-serif` and `monospace` if they are absent. For the intended typography, install:
 
-- **Atkinson Hyperlegible** (interface and reading/editing text)
-- **IBM Plex Mono** (code blocks and monospace elements)
+- **[Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible)** (interface and default reading/editing text)
+- **[IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono)** (code blocks and monospace elements)
+- **[Literata](https://fonts.google.com/specimen/Literata)** — recommended text font for vaults dedicated to long-form writing and reading (set it in **Settings → Appearance → Text font**)
 
 ## Installation
 
 > **Note:** Carta Calda is a **Light** theme. Make sure **Settings → Appearance → Base color scheme** is set to **Light**.
 
-### Via BRAT (Recommended for Testing & Auto-Updates)
+### Via Community Themes (Recommended)
+
+1. Open Obsidian **Settings → Appearance**.
+2. Under **Themes**, click **Manage**.
+3. Search for **Carta Calda**.
+4. Click **Install and use**, and make sure **Base color scheme** is set to **Light**.
+
+### Via BRAT (Beta Testing & Pre-Releases)
 
 1. Install and enable the **BRAT** (Beta Reviewers Auto-update Tester) community plugin in Obsidian.
 2. Open **Settings → BRAT → Add Beta Theme**.
