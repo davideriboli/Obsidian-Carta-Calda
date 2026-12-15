@@ -33,7 +33,7 @@ When opening an issue on [GitHub Issues](https://github.com/davideriboli/Obsidia
 
 Pull requests should preserve the design goals of **Carta Calda**:
 
-- **Design identity:** maintain the low-eye-strain warm paper palette (`#f8f5ef` / `#f4f1ea`), parchment sidebars (`#ece8de`), warm charcoal chrome (`#2b2a27`), and slate-blue accent (`#3d5a6c`).
+- **Design identity:** maintain the low-eye-strain warm paper palette (`#f8f5ef` / `#f4f1ea`), parchment sidebars (`#ece8de`), warm umber chrome (`#443f37`), and slate-blue accent (`#3d5a6c`).
 - **CSS variables first:** override Obsidian's built-in CSS custom properties whenever possible instead of targeting fragile DOM structures.
 - **No `!important`:** resolve cascade conflicts with clean selector specificity so users can still customize the theme with CSS snippets.
 - **Offline-first & zero network calls:** do not load external fonts, images, or remote assets in `theme.css`, in compliance with Obsidian's Developer Policies.

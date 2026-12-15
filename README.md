@@ -1,6 +1,6 @@
 # Carta Calda
 
-A low-eye-strain **light** theme for [Obsidian](https://obsidian.md), pairing warm paper reading surfaces with a high-contrast charcoal top bar and ribbon and calm slate-blue accents.
+A low-eye-strain **light** theme for [Obsidian](https://obsidian.md), pairing warm paper reading surfaces with a warm umber top bar and ribbon and calm slate-blue accents.
 
 Created by **[Davide Riboli](https://davideriboli.net)** (personal website and newsletter on Substack).
 
@@ -11,8 +11,8 @@ Created by **[Davide Riboli](https://davideriboli.net)** (personal website and n
 **Carta Calda** is designed for long reading and writing sessions without harsh pure-white glare:
 
 - **Warm paper surfaces**: primary editor canvas in `#f8f5ef` (`--background-primary`) and alternating/callout surfaces in `#f4f1ea` (`--background-primary-alt`), complemented by soft parchment sidebars and status bar (`#ece8de` / `#e5e0d5`).
-- **Warm charcoal chrome**: left ribbon and focused top tab bar in `#2b2a27` (`#3d3b37` when unfocused) with high-contrast light icons (`#ebe6dc` / `#ffffff`), framing the workspace cleanly while keeping the page bright.
-- **Slate blue accent**: `#3d5a6c` for interactive accents, active sidebar items, focused borders, checkboxes, and graph nodes, paired with muted `#2c4e63` links and subdued semantic colors across callouts, tags, and code syntax.
+- **Warm umber chrome**: left ribbon and focused top tab bar in `#443f37` (`#544e45` when unfocused) with high-contrast light icons (`#ebe6dc` / `#ffffff`), framing the workspace seamlessly in harmony with the paper surfaces.
+- **Slate blue default accent**: `#3d5a6c` for interactive accents, active sidebar items, focused borders, checkboxes, and graph nodes, paired with muted `#2c4e63` links and subdued semantic colors across callouts, tags, and code syntax (fully customizable via Obsidian's Accent color setting).
 - **Readable typography**: uses `Atkinson Hyperlegible` for both UI and body text (`1.6` line height) and `IBM Plex Mono` for inline code and code blocks.
 
 | Role | Color |
@@ -20,12 +20,16 @@ Created by **[Davide Riboli](https://davideriboli.net)** (personal website and n
 | Primary background | `#f8f5ef` |
 | Alternate background | `#f4f1ea` |
 | Secondary background / sidebar | `#ece8de` |
-| Ribbon & focused title bar | `#2b2a27` |
-| Unfocused title bar | `#3d3b37` |
-| Accent (slate blue) | `#3d5a6c` |
+| Ribbon & focused title bar | `#443f37` |
+| Unfocused title bar & ribbon | `#544e45` |
+| Accent (default slate blue) | `#3d5a6c` |
 | Body text | `#232323` |
 | Muted text | `#636059` |
 | Borders | `#cfc9bc` |
+
+### Customizing the Accent Color
+
+If you prefer a different accent color than the default slate blue (`#3d5a6c`), you can change it directly in Obsidian under **Settings → Appearance → Accent color**. Active sidebar items, links, tags, checkboxes, focus borders, blockquotes, text selections, and graph nodes automatically adapt to your chosen color (click the reset icon next to **Accent color** at any time to return to the theme default).
 
 ### Recommended Fonts
 
@@ -90,6 +94,10 @@ All screenshots below were captured directly from Obsidian in **Light** mode at 
 ## Author
 
 **Davide Riboli** — [https://davideriboli.net](https://davideriboli.net) (Substack)
+
+## Acknowledgments
+
+Special thanks to **Prof. Valentina Rachiele** for her keen eye and visual feedback—spotting the subtle bright 1 px border line separating the ribbon and top bar and helping refine their dark shade into a warmer, better-balanced tone in harmony with the paper surfaces.
 
 ## License
 
